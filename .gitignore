@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+
+# Data & model artifacts (too large / not source)
+data/
+*.parquet
+*.csv
+*.pkl
+*.bin
+*.joblib
+mlruns/
+mlartifacts/
+mlflow.db
+*.db
+
+# Secrets
+.env
+*.pem
+.aws/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
