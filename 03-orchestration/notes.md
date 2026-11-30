@@ -1,0 +1,18 @@
+# 03 — Orchestration & ML pipelines
+
+**Covers:** Reproducible training pipelines
+**Course material:** https://github.com/DataTalksClub/mlops-zoomcamp/tree/main/03-orchestration
+
+## Key takeaways
+- 
+
+## What broke & how I fixed it
+- 
+
+## How this maps to real systems
+<!-- e.g. how this would apply to an IoT telemetry pipeline -->
+- 
+
+## Homework
+- Solution: `homework.ipynb`
+- Answers:
